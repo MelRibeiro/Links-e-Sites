@@ -6,6 +6,7 @@ Se assim como eu, você tem dificuldade de achar sites para o que está precisan
 - https://www.cursoemvideo.com/
 - https://digitalinnovation.one/
 - https://www.rocketseat.com.br/discover
+- https://botstest.com/pt/roadmaps/learn/first-robot-program/
 
 
 ## Imagens sem direito autoral 🤳🏻
